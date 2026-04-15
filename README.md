@@ -15,3 +15,56 @@ Diseñada para árbitros de la **Federación de Baloncesto de Castilla-La Mancha
 
 ## 📂 Estructura del proyecto
 
+PROGRAMA/
+│
+├── app.py
+├── logic.py
+├── config.json
+├── ingresos.json
+├── estado.json
+│
+├── PDF/          # Aquí pones tus designaciones
+└── RESUMENES/    # Aquí se generan los PDFs mensuales
+
+
+## 🚀 Cómo ejecutar la aplicación
+
+1. Instala Python 3.10 o superior.  
+2. Instala las dependencias: pip install PyPDF2,  reportlab   
+3. Ejecuta la aplicación: python app.py
+
+   
+## 🛠 Tecnologías usadas
+
+- Python  
+- Tkinter  
+- PyPDF2  
+- ReportLab  
+- Git + GitHub  
+
+## 📄 Licencia
+
+Este proyecto está bajo licencia **MIT**.  
+Puedes usarlo, modificarlo y compartirlo libremente.
+
+---
+
+# ⭐ 2) `.gitignore` (cópialo en `.gitignore`)
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+
+# PDFs generados
+PDF/
+RESUMENES/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración local
+config.json
+estado.json
+ingresos.json
